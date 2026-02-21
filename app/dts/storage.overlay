@@ -1,0 +1,17 @@
+
+/ {
+  chosen {
+    zephyr,code-partition = &flash0;
+  };
+};
+
+&flash0 {
+  partitions {
+    compatible = "fixed-partitions";
+    # 64 KB demo storage at end of flash for UDS demo writes
+    storage0: partition@f0000 {
+      label = "storage";
+      reg = <0x000f0000 0x00010000>;
+    };
+  };
+};

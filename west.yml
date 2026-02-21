@@ -1,0 +1,18 @@
+
+manifest:
+  version: 0.14
+  projects:
+    - name: zephyr
+      url: https://github.com/zephyrproject-rtos/zephyr
+      revision: main
+      import:
+        path-prefix: modules
+        name-allowlist:
+          - hal/stm32
+          - mcuboot
+          - canopennode
+    - name: mcuboot
+      url: https://github.com/mcu-tools/mcuboot
+      revision: main
+  self:
+    path: app
